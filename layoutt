@@ -1,0 +1,1277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shrushti Patil - Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: #1c1c1c;
+      font-family: 'Montserrat', sans-serif;
+      color: #412334;
+    }
+
+    /* EXACT DESKTOP-1 FRAME */
+    .canvas {
+      width: 1120px;
+      margin: 0 auto;
+      background-color: #bed9dd;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* EXACT COLOR TOKENS FROM SCREENSHOT */
+    .bg-teal { background-color: #bed9dd; }
+    .bg-blue { background-color: #0d74b8; }
+    .bg-plum { background-color: #412334; }
+    .bg-peach { background-color: #f7e2d4; }
+
+    .c-teal { color: #bed9dd; }
+    .c-blue { color: #0d74b8; }
+    .c-plum { color: #412334; }
+    .c-peach { color: #f7e2d4; }
+    .c-white { color: #ffffff; }
+
+    /* =================================================
+       1. HERO SECTION
+    ================================================= */
+    .hero {
+      position: relative;
+    }
+
+    .hero-upper {
+      background-color: #bed9dd;
+      padding: 26px 65px 0 65px;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 34px;
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #412334;
+    }
+
+    .nav-logo svg {
+      width: 13px;
+      height: 13px;
+      fill: #412334;
+    }
+
+    .nav-links {
+      background-color: #0d74b8;
+      padding: 6px 26px;
+      display: flex;
+      gap: 34px;
+    }
+
+    .nav-links a {
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.2px;
+      transition: opacity 0.2s;
+    }
+
+    .nav-links a:hover {
+      opacity: 0.8;
+    }
+
+    .hero-grid {
+      display: flex;
+      align-items: flex-start;
+      position: relative;
+    }
+
+    .hero-photo-wrap {
+      position: relative;
+      width: 345px;
+      height: 365px;
+      flex-shrink: 0;
+      z-index: 3;
+      margin-bottom: -115px;
+    }
+
+    .hero-photo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 34px;
+      background: linear-gradient(180deg, #f8b35a 0%, #e57a29 55%, #69412b 100%);
+      display: block;
+    }
+
+    /* 4-POINT SPARKLE STARS */
+    .sparkle {
+      position: absolute;
+      fill: #412334;
+      pointer-events: none;
+    }
+
+    .sp-left {
+      width: 24px;
+      height: 24px;
+      left: -12px;
+      top: 175px;
+    }
+
+    .sp-bot-1 {
+      width: 22px;
+      height: 22px;
+      right: 26px;
+      bottom: -11px;
+    }
+
+    .sp-bot-2 {
+      width: 15px;
+      height: 15px;
+      right: 11px;
+      bottom: -22px;
+    }
+
+    .hero-title-group {
+      padding-left: 22px;
+      padding-top: 8px;
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: 86px;
+      line-height: 0.89;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    .t-row-1 {
+      display: block;
+      font-size: 86px;
+      font-weight: 700;
+      color: #412334;
+    }
+
+    .t-row-2 {
+      display: block;
+      color: rgba(65, 35, 52, 0.56);
+    }
+
+    .t-row-3 {
+      display: block;
+      color: rgba(65, 35, 52, 0.32);
+    }
+
+    .hero-lower {
+      background-color: #0d74b8;
+      padding: 34px 65px 72px 65px;
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    .hero-copy {
+      width: 56%;
+      color: #e6f2f5;
+      font-size: 11.5px;
+      line-height: 1.65;
+      font-weight: 400;
+    }
+
+    .scroll-circle {
+      position: absolute;
+      left: 50%;
+      bottom: -34px;
+      transform: translateX(-50%);
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      background-color: #bed9dd;
+      border: 1.5px solid #412334;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-size: 10.5px;
+      font-weight: 600;
+      line-height: 1.15;
+      color: #412334;
+      z-index: 6;
+      text-decoration: none;
+      transition: transform 0.2s;
+    }
+
+    .scroll-circle:hover {
+      transform: translateX(-50%) scale(1.06);
+    }
+
+    /* =================================================
+       2. ABOUT ME SECTION
+    ================================================= */
+    .about {
+      background-color: #412334;
+      padding: 90px 75px 68px 75px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 48px;
+    }
+
+    .about-col-left {
+      flex: 1.15;
+      padding-top: 6px;
+    }
+
+    .hello-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 64px;
+      font-weight: 500;
+      line-height: 1.04;
+      color: #f7e2d4;
+      margin-bottom: 28px;
+    }
+
+    .bio-box {
+      background-color: #f7e2d4;
+      color: #412334;
+      border-radius: 16px;
+      padding: 22px 26px;
+      font-size: 12.5px;
+      line-height: 1.65;
+      font-weight: 500;
+    }
+
+    .about-col-right {
+      width: 345px;
+      flex-shrink: 0;
+    }
+
+    .portrait-card {
+      background-color: #bed9dd;
+      position: relative;
+    }
+
+    .portrait-stage {
+      height: 275px;
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+    }
+
+    .peach-circle {
+      position: absolute;
+      width: 215px;
+      height: 215px;
+      border-radius: 50%;
+      background-color: #f7e2d4;
+      bottom: 14px;
+      z-index: 1;
+    }
+
+    .portrait-photo {
+      position: relative;
+      z-index: 2;
+      height: 248px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .blue-pill {
+      position: absolute;
+      background-color: #0d74b8;
+      height: 30px;
+      border-radius: 999px;
+      z-index: 3;
+    }
+
+    .pill-1 {
+      width: 118px;
+      left: -38px;
+      top: 72px;
+    }
+
+    .pill-2 {
+      width: 118px;
+      right: -24px;
+      top: 22px;
+    }
+
+    .contact-strip {
+      background-color: #0d74b8;
+      padding: 16px 22px 20px 22px;
+    }
+
+    .contact-strip h3 {
+      font-family: 'Anton', sans-serif;
+      font-size: 22px;
+      letter-spacing: 0.8px;
+      color: #412334;
+      margin-bottom: 4px;
+    }
+
+    .contact-strip p {
+      font-size: 10.5px;
+      font-weight: 600;
+      line-height: 1.45;
+      color: #2c1522;
+    }
+
+    /* =================================================
+       3. RESUME & SKILLS SECTION
+    ================================================= */
+    .resume {
+      background-color: #bed9dd;
+      padding: 54px 75px;
+      display: flex;
+      gap: 48px;
+      align-items: stretch;
+    }
+
+    .edu-exp-box {
+      width: 445px;
+      flex-shrink: 0;
+      background-color: #412334;
+      padding: 28px 30px 32px 30px;
+    }
+
+    .section-anton-center {
+      font-family: 'Anton', sans-serif;
+      font-size: 42px;
+      letter-spacing: 1px;
+      color: #bed9dd;
+      text-align: center;
+      margin-bottom: 16px;
+      line-height: 1.05;
+    }
+
+    .section-anton-center.mt {
+      margin-top: 24px;
+    }
+
+    .timeline {
+      list-style: none;
+    }
+
+    .timeline li {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+
+    .timeline li:last-child {
+      margin-bottom: 0;
+    }
+
+    .t-star {
+      width: 14px;
+      height: 14px;
+      fill: #f7e2d4;
+      margin-right: 12px;
+      margin-top: 3px;
+      flex-shrink: 0;
+    }
+
+    .t-content {
+      flex: 1;
+    }
+
+    .t-content strong {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: #f7e2d4;
+      line-height: 1.3;
+    }
+
+    .t-content span {
+      display: block;
+      font-size: 10px;
+      color: #cbb5c0;
+      margin-top: 2px;
+    }
+
+    .t-date {
+      font-size: 10px;
+      color: #cbb5c0;
+      white-space: nowrap;
+      margin-left: 12px;
+      margin-top: 2px;
+    }
+
+    .skills-col {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 6px 0;
+    }
+
+    .skills-para {
+      font-size: 11.5px;
+      line-height: 1.68;
+      color: #412334;
+      font-weight: 500;
+    }
+
+    .tools-block {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      margin: 22px 0;
+    }
+
+    .tools-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 35px);
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .icon-sm {
+      width: 35px;
+      height: 35px;
+      border-radius: 7px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .ic-ps { background-color: #001e36; color: #31a8ff; }
+    .ic-ai { background-color: #330000; color: #ff9a00; }
+    .ic-id { background-color: #49021f; color: #ff3366; }
+    .ic-cc { background-color: #111111; color: #ffffff; font-size: 15px; }
+    .ic-pr { background-color: #00005b; color: #9999ff; }
+    .ic-cv { background-color: #00c4cc; color: #ffffff; font-size: 9px; }
+
+    .tools-note {
+      font-size: 11px;
+      line-height: 1.55;
+      color: #412334;
+      font-weight: 500;
+    }
+
+    .pills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 165px);
+      gap: 14px 22px;
+      justify-content: center;
+    }
+
+    /* CLICKABLE CATEGORY PILLS */
+    .work-pill {
+      display: block;
+      text-decoration: none;
+      background-color: #412334;
+      color: #bed9dd;
+      font-family: 'Anton', sans-serif;
+      font-size: 19px;
+      letter-spacing: 0.8px;
+      text-align: center;
+      padding: 7px 0;
+      border-radius: 999px;
+      transition: transform 0.2s, opacity 0.2s;
+    }
+
+    .work-pill:hover {
+      transform: translateY(-2px);
+      opacity: 0.92;
+    }
+
+    /* =================================================
+       4 - 8. PORTFOLIO WORK SECTIONS
+    ================================================= */
+    .project-band {
+      padding: 58px 75px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 55px;
+    }
+
+    .proj-text {
+      flex: 1.15;
+    }
+
+    .proj-h1 {
+      font-family: 'Anton', sans-serif;
+      font-size: 52px;
+      line-height: 0.98;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+    }
+
+    .proj-h2 {
+      font-family: 'Anton', sans-serif;
+      font-size: 28px;
+      line-height: 1.05;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+
+    .brief-hd {
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .brief-p {
+      font-size: 12.5px;
+      line-height: 1.65;
+      margin-bottom: 30px;
+      font-weight: 500;
+    }
+
+    .soft-hd {
+      font-size: 14px;
+      font-weight: 800;
+      line-height: 1.18;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .soft-list {
+      display: flex;
+      gap: 28px;
+    }
+
+    .soft-unit {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .icon-lg {
+      width: 52px;
+      height: 52px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .soft-label-txt {
+      font-size: 12px;
+      font-weight: 700;
+      line-height: 1.25;
+      text-transform: uppercase;
+    }
+
+    /* CLICKABLE ARTWORK MOCKUPS */
+    .proj-art {
+      width: 315px;
+      flex-shrink: 0;
+      display: flex;
+      justify-content: flex-end;
+      position: relative;
+      cursor: pointer;
+    }
+
+    .proj-art img {
+      width: 315px;
+      height: 415px;
+      object-fit: cover;
+      border-radius: 16px;
+      box-shadow: 0 12px 26px rgba(0, 0, 0, 0.25);
+      display: block;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .proj-art:hover img {
+      transform: scale(1.025);
+      box-shadow: 0 16px 34px rgba(0, 0, 0, 0.35);
+    }
+
+    /* =================================================
+       DESKTOP 2 - 6 PROCESS WORK & STYLE MODALS (CONNECTIONS)
+    ================================================= */
+    .process-modal {
+      position: fixed;
+      inset: 0;
+      background-color: rgba(15, 15, 15, 0.85);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 999;
+      padding: 20px;
+    }
+
+    .process-modal:target {
+      display: flex;
+    }
+
+    .desktop-screen {
+      width: 960px;
+      max-width: 100%;
+      padding: 46px 56px 56px 56px;
+      position: relative;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+    }
+
+    .close-modal {
+      position: absolute;
+      top: 18px;
+      right: 24px;
+      text-decoration: none;
+      font-size: 26px;
+      font-weight: 700;
+      line-height: 1;
+      opacity: 0.85;
+    }
+
+    .close-modal:hover {
+      opacity: 1;
+    }
+
+    .proc-header {
+      text-align: center;
+      margin-bottom: 34px;
+    }
+
+    .proc-title {
+      font-family: 'Anton', sans-serif;
+      font-size: 46px;
+      line-height: 1;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .proc-sub {
+      font-family: 'Anton', sans-serif;
+      font-size: 26px;
+      line-height: 1.1;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .proc-body {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 36px;
+    }
+
+    .proc-col-side {
+      width: 175px;
+      flex-shrink: 0;
+    }
+
+    .proc-col-center {
+      flex: 1;
+    }
+
+    .proc-label {
+      font-family: 'Anton', sans-serif;
+      font-size: 21px;
+      line-height: 1.05;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .swatch-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .swatch-pill {
+      width: 135px;
+      height: 36px;
+      border-radius: 999px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    .prog-frames {
+      display: flex;
+      gap: 22px;
+      justify-content: center;
+    }
+
+    .prog-frames img {
+      width: 215px;
+      height: 290px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+      background-color: rgba(255, 255, 255, 0.12);
+    }
+
+    .font-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .font-item {
+      font-family: 'Anton', sans-serif;
+      font-size: 20px;
+      line-height: 1.15;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+
+  <main class="canvas">
+
+    <!-- 1. HERO -->
+    <header class="hero">
+      <div class="hero-upper">
+        <div class="navbar">
+          <div class="nav-logo">
+            <svg viewBox="0 0 24 24"><path d="M12 0L14.8 9.2L24 12L14.8 14.8L12 24L9.2 14.8L0 12L9.2 9.2L12 0Z"/></svg>
+            <span>Shrushti Patil</span>
+          </div>
+          <!-- TOP NAVBAR CONNECTIONS -->
+          <nav class="nav-links">
+            <a href="#about">About Me</a>
+            <a href="#resume">Resume</a>
+            <a href="#work">Work</a>
+          </nav>
+        </div>
+
+        <div class="hero-grid">
+          <div class="hero-photo-wrap">
+            <!-- IMAGE 1: HERO SUNSET PHOTO -->
+            <img src="shruuuu.jpeg" alt="Shrushti Sunset Silhouette" class="hero-photo" />
+            <svg class="sparkle sp-left" viewBox="0 0 24 24"><path d="M12 0L14.8 9.2L24 12L14.8 14.8L12 24L9.2 14.8L0 12L9.2 9.2L12 0Z"/></svg>
+            <svg class="sparkle sp-bot-1" viewBox="0 0 24 24"><path d="M12 0L14.8 9.2L24 12L14.8 14.8L12 24L9.2 14.8L0 12L9.2 9.2L12 0Z"/></svg>
+            <svg class="sparkle sp-bot-2" viewBox="0 0 24 24"><path d="M12 0L14.8 9.2L24 12L14.8 14.8L12 24L9.2 14.8L0 12L9.2 9.2L12 0Z"/></svg>
+          </div>
+
+          <div class="hero-title-group">
+            <h1 class="t-row-1">PORTFOLIO</h1>
+            <span class="t-row-2" aria-hidden="true">PORTFOLIO</span>
+            <span class="t-row-3" aria-hidden="true">PORTFOLIO</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-lower">
+        <p class="hero-copy">
+          Welcome to my design portfolio showcasing visual communication, branding, typography,
+          and digital storytelling. Explore selected academic and creative works crafted with
+          purposeful layouts, vibrant color palettes, and thoughtful artistic execution.
+        </p>
+      </div>
+
+      <!-- SCROLL DOWN CONNECTION -> RESUME SECTION -->
+      <a href="#resume" class="scroll-circle">Scroll<br />Down</a>
+    </header>
+
+    <!-- 2. ABOUT ME -->
+    <section id="about" class="about">
+      <div class="about-col-left">
+        <h2 class="hello-title">Hello,<br />I’m Shrushti</h2>
+        <div class="bio-box">
+          Hi, I’m a design student with a keen interest in visual communication, branding,
+          typography, and digital design. I enjoy experimenting with ideas, exploring different
+          creative approaches, and turning concepts into meaningful visual experiences. I’m always
+          eager to learn, improve my skills, and explore new opportunities in the design industry.
+        </div>
+      </div>
+
+      <div class="about-col-right">
+        <div class="portrait-card">
+          <div class="portrait-stage">
+            <div class="peach-circle"></div>
+            <!-- IMAGE 2: PROFILE PORTRAIT PHOTO -->
+            <img src="shru.jpeg" alt="Shrushti Patil" class="portrait-photo" />
+            <span class="blue-pill pill-1"></span>
+            <span class="blue-pill pill-2"></span>
+          </div>
+          <div class="contact-strip">
+            <h3>CONTACT</h3>
+            <p>Email: shrushtipatil@email.com</p>
+            <p>Phone: +91 98765 43210</p>
+            <p>Location: Mumbai, India</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. RESUME & SKILLS -->
+    <section id="resume" class="resume">
+      <div class="edu-exp-box">
+        <h2 class="section-anton-center">EDUCATION</h2>
+        <ul class="timeline">
+          <li>
+            <svg class="t-star" viewBox="0 0 24 24"><path d="M12 0L14.8 9.2L24 12L14.8 14.8L12 24L9.2 14.8L0 12L9.2 9.2L12 0Z"/></svg>
+            <div class="t-content">
+              <strong>St. Louis Convent High School</strong>
+              <span>High School</span>
+            </div>
+            <span class="t-date">2010 - 2021</span>
+          </li>
+          <li>
+            <svg class="t-star" viewBox="0 0 24 24"><path d="M12 0L14.8 9.2L24 12L14.8 14.8L12 24L9.2 14.8L0 12L9.2 9.2L12 0Z"/></svg>
+            <div class="t-content">
+              <strong>L.S. Raheja College of Arts and Commerce</strong>
+              <span>Junior College</span>
+            </div>
+            <span class="t-date">2021 - 2023</span>
+          </li>
+          <li>
+            <svg class="t-star" viewBox="0 0 24 24"><path d="M12 0L14.8 9.2L24 12L14.8 14.8L12 24L9.2 14.8L0 12L9.2 9.2L12 0Z"/></svg>
+            <div class="t-content">
+              <strong>B.Des, Atlas SkillTech University</strong>
+              <span>Bachelor of Design</span>
+            </div>
+            <span class="t-date">2023 - Present</span>
+          </li>
+        </ul>
+
+        <h2 class="section-anton-center mt">EXPERIENCE</h2>
+        <ul class="timeline">
+          <li>
+            <svg class="t-star" viewBox="0 0 24 24"><path d="M12 0L14.8 9.2L24 12L14.8 14.8L12 24L9.2 14.8L0 12L9.2 9.2L12 0Z"/></svg>
+            <div class="t-content">
+              <strong>Social Media Intern</strong>
+              <span>Creative Studio</span>
+            </div>
+            <span class="t-date">May - July 2024</span>
+          </li>
+          <li>
+            <svg class="t-star" viewBox="0 0 24 24"><path d="M12 0L14.8 9.2L24 12L14.8 14.8L12 24L9.2 14.8L0 12L9.2 9.2L12 0Z"/></svg>
+            <div class="t-content">
+              <strong>Branding Intern</strong>
+              <span>Design Agency</span>
+            </div>
+            <span class="t-date">Jan - Mar 2025</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="skills-col">
+        <p class="skills-para">
+          With experience as a branding and graphic design intern in corporate environments, I have
+          worked across diverse projects including brand identity, packaging, social media graphics,
+          and editorial layouts. Collaborating closely with creative teams has strengthened my
+          ability to translate concepts into clean, impactful visual systems while adapting to fast-paced
+          workflows and professional design standards.
+        </p>
+
+        <div class="tools-block">
+          <div class="tools-grid">
+            <span class="icon-sm ic-ps">Ps</span>
+            <span class="icon-sm ic-ai">Ai</span>
+            <span class="icon-sm ic-id">Id</span>
+            <span class="icon-sm ic-cc">✂</span>
+            <span class="icon-sm ic-pr">Pr</span>
+            <span class="icon-sm ic-cv">Canva</span>
+          </div>
+          <p class="tools-note">
+            Proficient in Adobe Photoshop, Illustrator, InDesign, and Premiere Pro for graphic design,
+            layout systems, and video editing.
+          </p>
+        </div>
+
+        <!-- CATEGORY PILL CONNECTIONS -->
+        <div class="pills-grid">
+          <a href="#work" class="work-pill">POSTERS</a>
+          <a href="#books-section" class="work-pill">BOOKS</a>
+          <a href="#zines-section" class="work-pill">ZINES</a>
+          <a href="#work" class="work-pill">TYPOGRAPHY</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PROJECT 1: MUSIC BAND POSTER -> CONNECTS TO DESKTOP 2 -->
+    <section id="work" class="project-band bg-blue">
+      <div class="proj-text">
+        <h2 class="proj-h1 c-teal">MUSIC BAND</h2>
+        <h3 class="proj-h2 c-teal">POSTER</h3>
+
+        <h4 class="brief-hd c-plum">PROJECT BRIEF</h4>
+        <p class="brief-p c-white">
+          The task was to design an A3 poster for an existing or imaginary band based on research
+          into their genre, style, and mood. The project focused on using typography, color, shapes,
+          and digital design tools to create a visually strong and well-composed poster.
+        </p>
+
+        <div class="soft-hd c-plum">SOFTWARES<br />USED</div>
+        <div class="soft-list">
+          <div class="soft-unit">
+            <span class="icon-lg ic-ai">Ai</span>
+            <span class="soft-label-txt c-teal">ADOBE<br />ILLUSTRATOR</span>
+          </div>
+          <div class="soft-unit">
+            <span class="icon-lg ic-ps">Ps</span>
+            <span class="soft-label-txt c-teal">ADOBE<br />PHOTOSHOP</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#desktop-2" class="proj-art" title="Click to view Process Work & Style">
+        <!-- IMAGE 3: MUSIC BAND POSTER (ABBA) -->
+        <img src="ABBA BAND.jpg" alt="Music Band Poster" />
+      </a>
+    </section>
+
+    <!-- 5. PROJECT 2: FILMOGRAPHIC POSTER -> CONNECTS TO DESKTOP 3 -->
+    <section class="project-band bg-plum">
+      <div class="proj-text">
+        <h2 class="proj-h1 c-blue">FILMOGRAPHIC POSTER</h2>
+        <h3 class="proj-h2 c-blue">POSTER</h3>
+
+        <h4 class="brief-hd c-teal">PROJECT BRIEF</h4>
+        <p class="brief-p c-blue">
+          The task was to design an infographic film poster translating key production facts, ratings,
+          awards, and box-office data into an engaging visual narrative using structured typography,
+          custom iconography, and cohesive color hierarchy.
+        </p>
+
+        <div class="soft-hd c-teal">SOFTWARES<br />USED</div>
+        <div class="soft-list">
+          <div class="soft-unit">
+            <span class="icon-lg ic-ai">Ai</span>
+            <span class="soft-label-txt c-blue">ADOBE<br />ILLUSTRATOR</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#desktop-3" class="proj-art" title="Click to view Process Work & Style">
+        <!-- IMAGE 4: FILMOGRAPHIC POSTER (DUNE) -->
+        <img src="DUNE FILMO copy.jpg" alt="Filmographic Poster" />
+      </a>
+    </section>
+
+    <!-- 6. PROJECT 3: ILLUSTRATIVE RECIPE BOOK -> CONNECTS TO DESKTOP 4 -->
+    <section id="books-section" class="project-band bg-teal">
+      <div class="proj-text">
+        <h2 class="proj-h1 c-plum">ILLUSTRATIVE</h2>
+        <h3 class="proj-h2 c-plum">RECIPE BOOK</h3>
+
+        <h4 class="brief-hd c-blue">PROJECT BRIEF</h4>
+        <p class="brief-p c-plum">
+          Art of Dessert is a visually guided recipe book designed to make baking easier for beginners
+          through clear layouts, engaging illustrations, and simple step-by-step instructions. It
+          transforms traditional recipes into easy-to-follow visual guides, making baking more
+          accessible and enjoyable.
+        </p>
+
+        <div class="soft-hd c-blue">SOFTWARES<br />USED</div>
+        <div class="soft-list">
+          <div class="soft-unit">
+            <span class="icon-lg ic-ai">Ai</span>
+            <span class="soft-label-txt c-plum">ADOBE<br />ILLUSTRATOR</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#desktop-4" class="proj-art" title="Click to view Process Work & Style">
+        <!-- IMAGE 5: ILLUSTRATIVE RECIPE BOOK -->
+        <img src="COVER COOKBOOK.png" alt="Illustrative Recipe Book" />
+      </a>
+    </section>
+
+    <!-- 7. PROJECT 4: ILLUSTRATED BOOK -> CONNECTS TO DESKTOP 5 -->
+    <section id="story-section" class="project-band bg-blue">
+      <div class="proj-text">
+        <h2 class="proj-h1 c-teal">ILLUSTRATED BOOK</h2>
+        <h3 class="proj-h2 c-teal">PUBLICATION</h3>
+
+        <h4 class="brief-hd c-plum">PROJECT BRIEF</h4>
+        <p class="brief-p c-white">
+          An illustrated narrative book exploring environmental storytelling through custom vector
+          landscapes, expressive typography, and balanced editorial spreads crafted for cohesive
+          visual pacing from cover to cover.
+        </p>
+
+        <div class="soft-hd c-plum">SOFTWARES<br />USED</div>
+        <div class="soft-list">
+          <div class="soft-unit">
+            <span class="icon-lg ic-ai">Ai</span>
+            <span class="soft-label-txt c-teal">ADOBE<br />ILLUSTRATOR</span>
+          </div>
+          <div class="soft-unit">
+            <span class="icon-lg ic-id">Id</span>
+            <span class="soft-label-txt c-teal">ADOBE<br />INDESIGN</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#desktop-5" class="proj-art" title="Click to view Process Work & Style">
+        <!-- IMAGE 6: ILLUSTRATED BOOK -->
+        <img src="kids book.jpeg" alt="Illustrated Book" />
+      </a>
+    </section>
+
+    <!-- 8. PROJECT 5: MATCH BOX ZINE -> CONNECTS TO DESKTOP 6 -->
+    <section id="zines-section" class="project-band bg-plum">
+      <div class="proj-text">
+        <h2 class="proj-h1 c-blue">MATCH BOX</h2>
+        <h3 class="proj-h2 c-blue">ZINE</h3>
+
+        <h4 class="brief-hd c-teal">PROJECT BRIEF</h4>
+        <p class="brief-p c-blue">
+          This project explores matchbox labels as an expressive part of India’s everyday visual
+          culture. It weaves together illustration, typography, symbolism, and cultural identity,
+          coming together in zine layouts to create meaningful visual communication rooted in
+          Indian culture.
+        </p>
+
+        <div class="soft-hd c-teal">SOFTWARES<br />USED</div>
+        <div class="soft-list">
+          <div class="soft-unit">
+            <span class="icon-lg ic-ai">Ai</span>
+            <span class="soft-label-txt c-blue">ADOBE<br />ILLUSTRATOR</span>
+          </div>
+          <div class="soft-unit">
+            <span class="icon-lg ic-id">Id</span>
+            <span class="soft-label-txt c-blue">ADOBE<br />INDESIGN</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#desktop-6" class="proj-art" title="Click to view Process Work & Style">
+        <!-- IMAGE 7: MATCH BOX ZINE -->
+        <img src="chingari.jpeg" alt="Match Box Zine" />
+      </a>
+    </section>
+
+  </main>
+
+  <!-- =================================================
+       DESKTOP - 2: PROCESS WORK & STYLE (MUSIC BAND POSTER)
+  ================================================= -->
+  <div id="desktop-2" class="process-modal">
+    <div class="desktop-screen bg-blue">
+      <a href="#work" class="close-modal c-plum">&times;</a>
+      <div class="proc-header">
+        <h2 class="proc-title c-plum">PROCESS WORK</h2>
+        <h3 class="proc-sub c-plum">AND STYLE</h3>
+      </div>
+
+      <div class="proc-body">
+        <div class="proc-col-side">
+          <h4 class="proc-label c-teal">COLOUR<br />PALETTE</h4>
+          <div class="swatch-stack">
+            <div class="swatch-pill" style="background-color: #091d42;"></div>
+            <div class="swatch-pill" style="background-color: #d9d6cf;"></div>
+          </div>
+        </div>
+
+        <div class="proc-col-center">
+          <h4 class="proc-label c-teal">PROGRESSIVE<br />WORK</h4>
+          <div class="prog-frames">
+            <!-- IMAGE 8: DESKTOP 2 PROGRESSIVE WORK 1 -->
+            <img src="abba 1.png" alt="ABBA Process 1" />
+            <!-- IMAGE 9: DESKTOP 2 PROGRESSIVE WORK 2 -->
+            <img src="abbba 2.png" alt="ABBA Process 2" />
+          </div>
+        </div>
+
+        <div class="proc-col-side">
+          <h4 class="proc-label c-teal">FONTS<br />USED</h4>
+          <div class="font-stack c-teal">
+            <div class="font-item">NEW<br />GOTHIC ROMAN</div>
+            <div class="font-item">TIMES<br />NEW ROMAN</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =================================================
+       DESKTOP - 3: PROCESS WORK & STYLE (FILMOGRAPHIC POSTER)
+  ================================================= -->
+  <div id="desktop-3" class="process-modal">
+    <div class="desktop-screen bg-plum">
+      <a href="#work" class="close-modal c-teal">&times;</a>
+      <div class="proc-header">
+        <h2 class="proc-title c-teal">PROCESS WORK</h2>
+        <h3 class="proc-sub c-teal">AND STYLE</h3>
+      </div>
+
+      <div class="proc-body">
+        <div class="proc-col-side">
+          <h4 class="proc-label c-blue">COLOUR<br />PALETTE</h4>
+          <div class="swatch-stack">
+            <div class="swatch-pill" style="background-color: #f3c86b;"></div>
+            <div class="swatch-pill" style="background-color: #d99116;"></div>
+            <div class="swatch-pill" style="background-color: #ffffff;"></div>
+            <div class="swatch-pill" style="background-color: #050505;"></div>
+          </div>
+        </div>
+
+        <div class="proc-col-center">
+          <h4 class="proc-label c-blue">PROGRESSIVE<br />WORK</h4>
+          <div class="prog-frames">
+            <!-- IMAGE 10: DESKTOP 3 PROGRESSIVE WORK 1 -->
+            <img src="DUNE 1.png" alt="Dune Process 1" />
+            <!-- IMAGE 11: DESKTOP 3 PROGRESSIVE WORK 2 -->
+            <img src="DUNE 2.png" alt="Dune Process 2" />
+          </div>
+        </div>
+
+        <div class="proc-col-side">
+          <h4 class="proc-label c-blue">FONTS<br />USED</h4>
+          <div class="font-stack c-blue">
+            <div class="font-item">TEKO</div>
+            <div class="font-item">DAVISON<br />ART NOUVEAU</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =================================================
+       DESKTOP - 4: PROCESS WORK & STYLE (ILLUSTRATIVE RECIPE BOOK)
+  ================================================= -->
+  <div id="desktop-4" class="process-modal">
+    <div class="desktop-screen bg-teal">
+      <a href="#books-section" class="close-modal c-blue">&times;</a>
+      <div class="proc-header">
+        <h2 class="proc-title c-blue">PROCESS WORK</h2>
+        <h3 class="proc-sub c-blue">AND STYLE</h3>
+      </div>
+
+      <div class="proc-body">
+        <div class="proc-col-side">
+          <h4 class="proc-label c-plum">COLOUR<br />PALETTE</h4>
+          <div class="swatch-stack">
+            <div class="swatch-pill" style="background-color: #ebb7b2;"></div>
+            <div class="swatch-pill" style="background-color: #8f4844;"></div>
+            <div class="swatch-pill" style="background-color: #faf9f6;"></div>
+            <div class="swatch-pill" style="background-color: #f9d16b;"></div>
+          </div>
+        </div>
+
+        <div class="proc-col-center">
+          <h4 class="proc-label c-plum">PROGRESSIVE<br />WORK</h4>
+          <div class="prog-frames">
+            <!-- IMAGE 12: DESKTOP 4 PROGRESSIVE WORK 1 -->
+            <img src="Screenshot 2026-12-07 204742.png" alt="Recipe Book Spread 1" />
+            <!-- IMAGE 13: DESKTOP 4 PROGRESSIVE WORK 2 -->
+            <img src="Screenshot 2026-12-07 204812.png" alt="Recipe Book Spread 2" />
+          </div>
+        </div>
+
+        <div class="proc-col-side">
+          <h4 class="proc-label c-plum">FONTS<br />USED</h4>
+          <div class="font-stack c-plum">
+            <div class="font-item">PATRIK<br />HAND</div>
+            <div class="font-item">PACIFIOV</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =================================================
+       DESKTOP - 5: PROCESS WORK & STYLE (ILLUSTRATED BOOK)
+  ================================================= -->
+  <div id="desktop-5" class="process-modal">
+    <div class="desktop-screen bg-blue">
+      <a href="#story-section" class="close-modal c-plum">&times;</a>
+      <div class="proc-header">
+        <h2 class="proc-title c-plum">PROCESS WORK</h2>
+        <h3 class="proc-sub c-plum">AND STYLE</h3>
+      </div>
+
+      <div class="proc-body">
+        <div class="proc-col-side">
+          <h4 class="proc-label c-teal">COLOUR<br />PALETTE</h4>
+          <div class="swatch-stack">
+            <div class="swatch-pill" style="background-color: #b79fd6;"></div>
+            <div class="swatch-pill" style="background-color: #4cc2e8;"></div>
+            <div class="swatch-pill" style="background-color: #f3e4b2;"></div>
+            <div class="swatch-pill" style="background-color: #549b94;"></div>
+          </div>
+        </div>
+
+        <div class="proc-col-center">
+          <h4 class="proc-label c-teal">PROGRESSIVE<br />WORK</h4>
+          <div class="prog-frames">
+            <!-- IMAGE 14: DESKTOP 5 PROGRESSIVE WORK 1 -->
+            <img src="kids book.jpeg" alt="Storybook Spread 1" />
+            <!-- IMAGE 15: DESKTOP 5 PROGRESSIVE WORK 2 -->
+            <img src="kids book.jpg" alt="Storybook Spread 2" />
+          </div>
+        </div>
+
+        <div class="proc-col-side">
+          <h4 class="proc-label c-teal">FONTS<br />USED</h4>
+          <div class="font-stack c-teal">
+            <div class="font-item">AMATIC<br />SC</div>
+            <div class="font-item">CAVEAT</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =================================================
+       DESKTOP - 6: PROCESS WORK & STYLE (MATCH BOX ZINE)
+  ================================================= -->
+  <div id="desktop-6" class="process-modal">
+    <div class="desktop-screen bg-plum">
+      <a href="#zines-section" class="close-modal c-teal">&times;</a>
+      <div class="proc-header">
+        <h2 class="proc-title c-teal">PROCESS WORK</h2>
+        <h3 class="proc-sub c-teal">AND STYLE</h3>
+      </div>
+
+      <div class="proc-body">
+        <div class="proc-col-side">
+          <h4 class="proc-label c-blue">COLOUR<br />PALETTE</h4>
+          <div class="swatch-stack">
+            <div class="swatch-pill" style="background-color: #d92638;"></div>
+            <div class="swatch-pill" style="background-color: #f4d942;"></div>
+            <div class="swatch-pill" style="background-color: #37468c;"></div>
+            <div class="swatch-pill" style="background-color: #c24b24;"></div>
+          </div>
+        </div>
+
+        <div class="proc-col-center">
+          <h4 class="proc-label c-blue">PROGRESSIVE<br />WORK</h4>
+          <div class="prog-frames">
+            <!-- IMAGE 16: DESKTOP 6 PROGRESSIVE WORK 1 -->
+            <img src="WhatsApp Image 2026-12-07 at 9.45.14 PM.jpeg" alt="Chingari Zine Spread 1" />
+            <!-- IMAGE 17: DESKTOP 6 PROGRESSIVE WORK 2 -->
+            <img src="process work.jpeg" alt="Chingari Zine Spread 2" />
+          </div>
+        </div>
+
+        <div class="proc-col-side">
+          <h4 class="proc-label c-blue">FONTS<br />USED</h4>
+          <div class="font-stack c-blue">
+            <div class="font-item">DRUK<br />CONDENSED</div>
+            <div class="font-item">ROZHA<br />ONE</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
+
